@@ -118,7 +118,7 @@ const garv = {
 - ✅ Google: Android App Development using Kotlin  
 - ✅ IBM: Python for Data Science
 - ✅ GFG: DSA Fundamentals
-- 🎓 BTech CSE @ SSIPMT (Currently: 5th semester)
+- 🎓 BTech CSE @ SSIPMT (Currently: 8th semester)
 
 ---
 
